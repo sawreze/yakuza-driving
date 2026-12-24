@@ -1,0 +1,13 @@
+# 저작권이 있는 음원·영상·외부 3D 모델은 공개 레포에 올리지 않습니다
+music/*
+!music/playlist.json
+video/
+cars/
+chars3d/
+# 비밀값
+.env
+.env.*
+*.key
+*.pem
+node_modules/
+__pycache__/
